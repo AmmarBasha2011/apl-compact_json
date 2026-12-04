@@ -1,0 +1,20 @@
+{
+  "name": "compact_json",
+  "package": "compact-json",
+  "version": "1.0.0",
+  "title": "مكتبة compact_json — مكتبة compact_json للغة APL للغة APL",
+  "description": "مكتبة compact_json للغة APL. كلمات عربية للغة APL تلف حزمة compact_json.",
+  "entry": "compact_json_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "compact-json"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "compact_json"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-compact_json"
+}
